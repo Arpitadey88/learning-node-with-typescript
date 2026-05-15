@@ -1,0 +1,20 @@
+[
+  {
+    "id":1,
+    "name":"Portable Power Bank 20000mAh",
+    "description":"High-capacity fast charging powerF bank with dual USB output and LED battery indicator.",
+    "price":2500
+  },
+  {
+    "id":3,
+    "name":"Mechanical Gaming Keyboard",
+    "description":"RGB backlit mechanical keyboard with blue switches and anti-ghosting support.",
+    "price":3500
+  },
+  {
+    "id":1778695191009,
+    "name":"Portable Power Bank 20000mAh a1",
+    "description":"dual USB output and LED battery indicator.1111",
+    "price":5000
+  }
+]
